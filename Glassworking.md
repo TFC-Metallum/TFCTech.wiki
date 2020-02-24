@@ -1,4 +1,3 @@
-# Glassworking
 For manipulating Glassworking recipes, a hook is provided:
 ```zenscript
 // Import the recipe methods into your script.
