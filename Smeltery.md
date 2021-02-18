@@ -16,3 +16,4 @@ Smeltery.removeRecipe(String registryName);
 ```
 Important things to note:
 - `meltTemp` is at which temperature the recipe completely transform all inputs into the molten liquid.
+- Firebox accept any fuel item registered in TFC's fuel system: https://terrafirmacraft.github.io/Documentation/1.12.x/crafttweaker/items/
