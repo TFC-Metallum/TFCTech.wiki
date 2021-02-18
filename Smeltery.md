@@ -3,7 +3,8 @@ For manipulating Smeltery recipes, a hook is provided:
 import mods.tfctech.Smeltery; // Imports the Smeltery methods into your script
 import mods.tfctech.SmelteryRecipeBuilder; // Imports the smeltery recipe builder into your script
 // Returns a recipe builder
-SmelteryRecipeBuilder builder = Smeltery.addRecipe(String registryName, ILiquidStack output, float meltTemp);
+var builder as SmelteryRecipeBuilder;
+builder = Smeltery.addRecipe(String registryName, ILiquidStack output, float meltTemp);
 // Adds input to the recipe (recipes can have between 1 and 8 inputs).
 builder.addInput(IIngredient input);
 // Builds and register the recipe
